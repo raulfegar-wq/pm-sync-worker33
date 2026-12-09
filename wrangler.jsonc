@@ -1,0 +1,12 @@
+{
+  "name": "pm-sync-worker33",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "kv_namespaces": [
+    { "binding": "SYNC_KV","id": "fe4ece3d9ee849a2a8345905f13d165e" }
+  ],
+  "vars": {
+    "APP_URL": "https://charts.ct.ws/"
+  }
+}
